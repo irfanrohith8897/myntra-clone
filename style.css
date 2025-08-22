@@ -1,0 +1,122 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    list-style: none;
+    font-family: sans-serif;
+    color: black;
+    text-decoration: none;
+}
+.header{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 0px 2px 0px grey;
+}
+
+.header-left{
+    width: 55%;
+    display: flex;
+    align-items: center;
+}
+
+.menu>ul{
+    display: flex;
+    gap: 35px;
+}
+
+li{
+    font-weight: bold;
+}
+
+.header-right{
+    width: 45%;
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+}
+
+.header-right form{
+    width: 60%;
+    display: flex;
+    height: 32px;
+    border: 0.5px solid #ccc;
+    border-radius: 3px;
+}
+
+.header-right form button{
+    width: 10%;
+    border: none;
+    background: transparent;
+}
+.header-right form input{
+    width: 90%;
+    border: none;
+}
+.header-right form input:focus{
+    outline: none;
+}
+.header-right .profile{
+    display: flex;
+}
+.header-right .profile ul{
+    display: flex;
+ }
+
+.header-right .profile ul li{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    margin-right: 20px;
+    font-size: 14px;
+}
+
+.sales-section{
+    /* width: 100%; */
+    display: flex;
+    margin: 20px 50px;
+}
+.sales-section img{
+    width: 50%;
+}
+.savings{
+    /* width: 100%; */
+    margin: 20px 50px;
+}
+.savings img{
+    width: 100%;
+}
+.brand{
+    /* width: 100%; */
+    display: flex;
+    margin: 40px 50px;
+}
+.brandItem{
+    width: 17%;
+}
+.brandItem img{
+    width: 100%;
+}
+.shop{
+    margin: 0px 50px;
+}
+.shop img{
+    width: 100%;
+    
+}
+
+.category{
+    margin: 20px 70px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.category .category-item{
+    width: 16%;
+}
+
+.category .category-item img{
+    width: 100%;
+}
